@@ -16,27 +16,3 @@ Species: *Acanthais brevidentata*, *Crepidula incurva*, *Diodora alta*, *Fissure
 ## Data availability
 NCBI SRA, BioProject TBD.<br>
 Loyola ecommons TBD.<br>
-
-# Genome Assembly Pipeline
-
-## 1. Read filtering
-
-[fastp](https://github.com/OpenGene/fastp): `1_read_filtering/fastp.sh`
-
-## 2. Genome estimates
-
-[Jellyfish](https://github.com/gmarcais/Jellyfish): `2_genome_estimates/jellyfish.sh`<br>
-[GenomeScope2](https://github.com/tbenavi1/genomescope2.0): `2_genome_estimates/genomescope2.sh`<br>
-[GenomeScope v1](https://github.com/schatzlab/genomescope): `2_genome_estimates/genomescope.sh`
-
-## 3. Assembly
-
-[SPAdes](https://github.com/ablab/spades): `3_assembly/spades.sh`<br>
-[MEGAHIT](https://github.com/voutcn/megahit): `3_assembly/megahit.sh`<br>
-[Platanus](https://github.com/Gabaldonlab/redundans) (within Redundans): `3_assembly/platanus_redundans.sh`<br>
-[Redundans](https://github.com/Gabaldonlab/redundans): `3_assembly/redundans.sh`
-
-## 4. Evaluation
-
-[QUAST](https://github.com/ablab/quast): `4_evaluation/QUAST.sh`<br>
-[BUSCO](https://busco.ezlab.org) (metazoa_odb10): `4_evaluation/BUSCOs.sh`

@@ -15,6 +15,7 @@ Species: *Acanthais brevidentata*, *Crepidula incurva*, *Diodora alta*, *Fissure
 NCBI SRA, BioProject TBD.<br>
 Loyola ecommons TBD.<br>
 
+## Citation
 If you use this repository, please cite:
 
 Rebolledo S.O, Alde N, Collin R, Cunha TJ. 2026. **Novel genome assemblies for ten Eastern Pacific marine gastropods**. *Scientific Data* (in prep). DOI: TBD
